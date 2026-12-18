@@ -1,0 +1,17 @@
+{
+  "name": "mob-appstore-playstore-review-prep",
+  "displayName": "App Store and Google Play Store Submission and Rejection Prevention (Chuẩn bị Phát hành App Store và Google Play Store Tránh Bị Từ chối)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/mob-appstore-playstore-review-prep",
+  "homepage": "https://github.com/vbc-official",
+  "description": "App Store and Google Play Store Submission and Rejection Prevention | Chuẩn bị Phát hành App Store và Google Play Store Tránh Bị Từ chối - Chuẩn bị bản phát hành iOS App Store",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply mob-appstore-playstore-review-prep (Chuẩn bị Phát hành App Store và Google Play Store Tránh Bị Từ chối) to my current task",
+    "Validate inputs and checklist for mob-appstore-playstore-review-prep"
+  ]
+}
